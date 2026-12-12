@@ -4,24 +4,45 @@
 @custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 
 [data-theme="light"] {
-  --background: #fafafa;
-  --foreground: #171717;
+  --foreground: #2b211c;
+  /* 따뜻한 크림 → 피치 → 로즈 톤 그라데이션 */
+  --page-bg:
+    radial-gradient(60% 45% at 15% 0%, #ffe3c8 0%, transparent 70%),
+    radial-gradient(55% 45% at 100% 30%, #fbd5d5 0%, transparent 70%),
+    radial-gradient(70% 50% at 50% 100%, #fde9d4 0%, transparent 70%),
+    linear-gradient(170deg, #fff8f1 0%, #fdf0e6 50%, #fbeae6 100%);
 }
 
 [data-theme="dark"] {
-  --background: #0a0a0a;
-  --foreground: #ededed;
+  --foreground: #f5ebe4;
+  --page-bg:
+    radial-gradient(60% 45% at 15% 0%, #3a2418 0%, transparent 70%),
+    radial-gradient(55% 45% at 100% 30%, #3a1f26 0%, transparent 70%),
+    radial-gradient(70% 50% at 50% 100%, #2e2018 0%, transparent 70%),
+    linear-gradient(170deg, #17120f 0%, #1b1412 50%, #1d1315 100%);
 }
 
 @theme inline {
-  --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans), system-ui, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --font-sans:
+    "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui,
+    "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
   --font-mono: var(--font-geist-mono);
 }
 
+html {
+  background: #fdf0e6;
+}
+
+[data-theme="dark"] {
+  background: #1b1412;
+}
+
 body {
-  background: var(--background);
+  min-height: 100dvh;
+  background: var(--page-bg);
   color: var(--foreground);
   font-family: var(--font-sans);
+  letter-spacing: -0.01em;
+  word-break: keep-all;
 }

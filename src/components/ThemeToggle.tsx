@@ -28,7 +28,7 @@ export default function ThemeToggle() {
       type="button"
       onClick={toggle}
       aria-label="밝은 화면 / 어두운 화면 전환"
-      className="flex h-10 w-10 items-center justify-center rounded-full border border-zinc-300 bg-white text-lg transition hover:shadow-md dark:border-zinc-700 dark:bg-zinc-900"
+      className="flex h-10 w-10 items-center justify-center rounded-full border border-white/60 bg-white/45 text-base shadow-[0_6px_18px_-10px_rgba(140,70,30,0.3)] backdrop-blur-xl transition duration-300 hover:bg-white/65 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-400 dark:border-white/10 dark:bg-white/[0.06] dark:hover:bg-white/10"
     >
       <span className="dark:hidden" aria-hidden>
         🌙

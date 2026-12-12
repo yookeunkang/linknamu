@@ -16,8 +16,9 @@ export type Profile = {
 };
 
 export const profile: Profile = {
-  name: "이름",
-  bio: "세계 최강 바이브코드",
+  name: "김개발",
+  bio: "풀스택 개발자 | 요즘에는 AI 개발에 관심이 많아요.",
+  avatar: "https://placehold.co/150x150/orange/white",
   links: [
     { id: "github", title: "GitHub", url: "https://github.com" },
     { id: "blog", title: "블로그", url: "https://example.com" },
