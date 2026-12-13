@@ -1,4 +1,4 @@
-import LinkCard from "@/components/LinkCard";
+import LinkList from "@/components/LinkList";
 import Profile from "@/components/Profile";
 import ThemeToggle from "@/components/ThemeToggle";
 import { profile } from "@/data/profile";
@@ -12,11 +12,7 @@ export default function Home() {
 
       <Profile name={profile.name} bio={profile.bio} avatar={profile.avatar} />
 
-      <nav aria-label="링크 목록" className="flex w-full flex-col gap-4">
-        {profile.links.map((link) => (
-          <LinkCard key={link.id} id={link.id} title={link.title} url={link.url} />
-        ))}
-      </nav>
+      <LinkList links={profile.links} />
     </main>
   );
 }
